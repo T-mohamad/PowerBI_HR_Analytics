@@ -24,6 +24,9 @@ It covers the full workflow from **data extraction, transformation, and loading 
     - Years since last promotion  
     - Working hours segmented by department and job role
   ## 📸 Dashboard Preview
+
+  <img width="1311" height="731" alt="HR_Dashboard" src="https://github.com/user-attachments/assets/17d9b585-0acc-4b0a-b7a6-34601affa7e4" />
+
    
 
 ## 📂 Project Structure
